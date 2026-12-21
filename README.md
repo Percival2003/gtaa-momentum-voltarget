@@ -174,8 +174,8 @@ Note that Yahoo Finance data can be revised over time, so re-running the script 
 ```
 .
 ├── gtaa_backtest.py   # Backtest, metrics, bootstrap and plots
-├── resultados.csv     # Performance table
-├── resultados.png     # Equity curves and drawdowns
+├── resultados.png     # Equity curves and drawdowns   
+├── requirements.txt
 └── README.md
 ```
 
